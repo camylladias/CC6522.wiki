@@ -1,4 +1,4 @@
-**Salute**
+**Projeto 2 - Controle de Elevadores**
 
 * [Home](https://github.com/camylladias/CC6522/wiki/)
 
