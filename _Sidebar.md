@@ -4,5 +4,11 @@
 
 **Diagramas**
 * [Casos de Uso](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Casos-de-Uso)<br>
+* Diagrama de Classes
+* Diagrama de Sequência
+* Diagrama de Estados
+* Diagrama de Atividades
+* Diagrama de Componentes e Implantação <br>
 
-**Especificações de Caso de Uso**
+**Especificações de Caso de Uso** <br>
+...
