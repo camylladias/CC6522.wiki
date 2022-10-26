@@ -4,3 +4,5 @@
 
 **Diagramas**
 * [Casos de Uso](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Casos-de-Uso)<br>
+
+**Especificações de Caso de Uso**
