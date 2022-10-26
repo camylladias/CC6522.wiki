@@ -1,4 +1,4 @@
-_Centro Universitário FEI – Laboratório de Modelagem de Software Orientado a Objetos(CC6522)<br>_
+_Centro Universitário FEI – Laboratório de Modelagem de Software Orientado a Objetos (CC6522)<br>_
 
 Integrantes | RA
 -- | --
