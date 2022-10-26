@@ -1,5 +1,4 @@
 _Centro Universitário FEI – CC6522<br>_
-_Projeto de Curso (PROJETO #2)_
 
 Integrantes | RA
 -- | --
