@@ -1,3 +1,6 @@
+
+![CasosUsoPj2](https://user-images.githubusercontent.com/99925809/198746978-ecf868ef-30ad-4554-be1c-3c9828fdffb0.jpg)
+
 Atores                | Use Case
 -- | --
 PC - passageiro comum | CHE - chamada elevador
