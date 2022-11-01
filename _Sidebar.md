@@ -11,4 +11,17 @@
 * Diagrama de Componentes e Implantação <br>
 
 **Especificações de Caso de Uso** <br>
-...
+Login
+Abre Porta
+Seleciona Andar
+Cadastro VIP
+Acesso VIP
+Gerencia Usuarios
+Desativa Elevador
+Configuracao Elevador
+Log Usuario
+Audita Registro
+Incendio
+Excesso de Carga
+Emergencia Comum
+
