@@ -11,7 +11,7 @@
 * Diagrama de Componentes e Implantação <br>
 
 **Especificações de Caso de Uso** <br>
-* [(UC_01) | Login](https://github.com/camylladias/CC6522/wiki/Login---UC_01)
+* [(UC_01) | Login](https://github.com/camylladias/CC6522/wiki/Login)
 * (UC_02) | Abre Porta
 * (UC_03) | Seleciona Andar
 * (UC_04) | Cadastro VIP
