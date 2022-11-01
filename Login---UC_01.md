@@ -7,6 +7,6 @@
 |Pós-condições| |
 |Fluxo Principal||
 |Fluxo Alternativo||
-|Inclusão|n/a|
-|Extensão|n/a|
+|Inclusão||
+|Extensão||
 
