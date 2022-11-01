@@ -1,7 +1,7 @@
 |           | Caso de Uso|
 |:-----------|--------------------------|
-|Identificação | UC_01|
-|Função| Autenticar login no sistema|
+|Identificação | UC_|
+|Função| |
 |Atores | |
 |Pré-condições| |
 |Pós-condições| |
