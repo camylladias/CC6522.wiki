@@ -3,14 +3,16 @@
 * [Home](https://github.com/camylladias/CC6522/wiki/)
 
 **Diagramas**
-* [Casos de Uso](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Casos-de-Uso)<br>
-* Diagrama de Classes
-* Diagrama de Sequência
-* Diagrama de Estados
-* Diagrama de Atividades
-* Diagrama de Componentes e Implantação <br>
+* [Casos de Uso](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Casos-de-Uso)
+* [Diagrama de Classes](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Classes)
+* [Diagrama de Sequência](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Sequencia)
+* [Diagrama de Estados](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Estados)
+* [Diagrama de Atividades](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Atividades)
+* [Diagrama de Componentes](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Componentes)
+* [Diagrama de Implantação](https://github.com/camylladias/CC6522/wiki/Diagrama-de-Implantacao)
+ <br>
 
-**Especificações de Caso de Uso** <br>
+**Especificações de Caso de Uso** 
 * [(UC_01) | Login](https://github.com/camylladias/CC6522/wiki/Login)
 * [(UC_02) | Abre Porta](https://github.com/camylladias/CC6522/wiki/Abre-Porta)
 * [(UC_03) | Seleciona Andar](https://github.com/camylladias/CC6522/wiki/Seleciona-Andar)
